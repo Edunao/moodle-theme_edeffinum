@@ -1,0 +1,22 @@
+<ul class="coursedetails" role="list" aria-label="{{#str}}coursedetails, theme_edeffinum{{/str}}">
+    {{#category}}
+        <li class="category " role="listitem">
+            <div class="itemtitle">{{#str}}category{{/str}}</div>
+            <div class="itemelement">{{{category}}}</div>
+        </li>
+    {{/category}}
+    {{#intro}}
+        <li class="description " role="listitem">
+            <div class="itemtitle">{{#str}}description{{/str}}</div>
+            <div class="itemelement">{{{intro}}}</div>
+        </li>
+    {{/intro}}
+    {{#customdata}}
+        {{#fielddata}}
+            <li class="customfield " role="listitem">
+                <div class="itemtitle">{{{name}}}</div>
+                <div class="itemelement">{{{fielddata}}}</div>
+            </li>
+        {{/fielddata}}
+    {{/customdata}}
+</ul>

@@ -1,0 +1,95 @@
+// For banner.
+#page-site-index {
+  .headerlogo {
+    margin-bottom: 10px;
+
+    img {
+      max-width: 150px;
+    }
+    .logocentre {
+      text-align: right;
+    }
+  }
+
+  .frontpagebanner {
+    position: relative;
+
+    #frontpagebanner-slider .carousel-control {
+      width:5%;
+      opacity: 1;
+
+      span {
+        font-size: 35px;
+        color: #083e6c;
+
+        &:hover {
+          color: #031525;
+        }
+      }
+    }
+
+    .frontpagebanner-image {
+      -webkit-background-size: cover;
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      height: 300px;
+    }
+    .frontpagebanner-caption {
+      position: absolute;
+      right: 15%;
+      left: 15%;
+      z-index: 10;
+      padding-top: 20px;
+      text-align: center;
+      background-color: #fff;
+      border-radius: 8px 8px 0 0;
+      color: #083e6c;
+      padding-bottom: 0;
+      bottom: 0;
+
+      h3 {
+        font-size: 1.2em;
+        margin-bottom: 0;
+      }
+    }
+  }
+
+  .frontpagebuttons {
+    margin: 1.6rem auto 2.3rem auto;
+    max-width: 1000px;
+
+    .encart_ams {
+      border-radius: 0;
+      border: 0.135em solid #3860ac;
+      width: 100%;
+      background-color: #3860ac;
+      color: #fff;
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 15px;
+
+      i {
+        font-size: 2em;
+      }
+
+      span {
+        text-transform: uppercase;
+        font-weight: 700;
+        font-size: .8em;
+      }
+    }
+  }
+}
+@media (min-width: 768px) {
+  body.limitedwidth:not(#page-site-index) #page.drawers:not(.show-drawer-left) .main-inner,
+  body.limitedwidth:not(#page-site-index) #page:not(.show-drawer-right) .main-inner {
+    max-width: 70% !important;
+  }
+}
+#page-site-index .fpwonderbox {
+  margin: 1.6rem auto 2.3rem auto;
+  max-width: 1000px;
+}

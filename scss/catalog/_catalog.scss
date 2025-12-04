@@ -1,0 +1,56 @@
+// Course catalog partial — imports all catalog pieces.
+@import "modal";
+@import "filters";
+@import "coursestiles";
+@import "coursedetail";
+
+#page-theme-edeffinum-pages-catalog {
+
+  #page-header {
+    margin-bottom: 1rem;
+
+    .d-flex {
+      width: 100%;
+      > .me-auto {
+        margin: 0 !important;
+        width: 100%;
+        .page-header-headings {
+          width: 100%;
+          > h1.h2 {
+            text-align: center;
+          }
+        }
+      }
+    }
+
+  }
+
+  #catalog-search-container {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.5rem;
+
+    #catalog-search {
+      flex: 1 1 auto;
+      max-width: none;
+      min-width: 200px;
+    }
+
+    #catalog-result-count,
+    #catalog-page-info {
+      white-space: nowrap;
+    }
+
+    #catalog-result-count + #catalog-page-info {
+      margin-left: 1rem;
+    }
+  }
+
+  .usermenu-container + .divider,
+  .editmode-switch-form {
+    display: none !important;
+  }
+
+}

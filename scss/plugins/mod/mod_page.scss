@@ -1,0 +1,4 @@
+/* Hide the main activity title on the homepage (course ID 1) */
+#page-mod-page-view.course-1 h1.h2 {
+  display:none;
+}

@@ -1,0 +1,162 @@
+// Global frontpage overrides.
+#page-site-index {
+  h4 {
+    font-size: 2rem;
+    text-transform: none !important;
+    letter-spacing: 1px;
+  }
+  #page.drawers div[role="main"] { padding: 0; }
+  #region-main {
+    box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+    border: 0;
+  }
+  br { display: none; }
+  #topofscroll {
+    max-width: 1500px; margin-top: 0; padding: 0 !important;
+    .paging.paging-morelink { display: none; }
+    .secondary-navigation { padding-bottom: 0; }
+    #page-header        { display: none; }
+    #page-content       { padding-bottom: 0 !important; }
+  }
+  .frontpagebuttons .encart_ams img.button-img { max-height: 30px; }
+  a.hybtn {
+    font-size: 1.25rem;
+  }
+  #block04 {
+    .black-bg {
+      background-color: #3276BA;
+    }
+    a.hybtn {
+      background-color: white;
+      color: #292C2F;
+      border-color: #292C2F;
+    }
+    .project-inner {
+      h5 {
+        font-size: 1.4rem;
+      }
+      a {
+        color: white;
+      }
+    }
+    h4, .block04design1__arrow {
+      color: white;
+    }
+    .single-project {
+      height: 375px;
+    }
+    .blockbgcolor {padding-bottom: 0;}
+  }
+  #block06 {
+    background-color: white;
+
+    .main-title h4 {
+      font-size: 3rem;
+      margin-top: 100px;
+    }
+    #block06-img {
+      background-size: contain;
+      background-position: bottom;
+      background-repeat: no-repeat;
+      padding: 0;
+      min-height: 512px;
+    }
+    @media (min-width: 1200px) {
+      .hire-us-content {
+        padding-left: 5rem;
+      }
+    }
+    @media (max-width: 1023.98px) {
+
+      .row {
+        display: flex;
+        flex-direction: column;
+      }
+      .col-lg-6.text-center.d-flex.align-items-center {
+        order: 1;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+      }
+      #block06-img {
+        order: 2;
+        max-width: 100% !important;
+        flex: 0 0 100% !important;
+        min-height: 400px;
+      }
+    }
+  }
+  #block19 {
+    background-color: #3276BA;
+    margin-top: 80px;
+    h4 {
+      color: white;
+    }
+  }
+  #block20 footer {
+    background-color: #222 !important;
+
+    .footer-dec p,
+    .footer-menu li a {
+      color: #fff;
+    }
+
+    // Target the 4 footer columns
+    .row {
+      // === Large screens (≥ LG): keep the separators visible but without content ===
+      @media (min-width: 992px) {
+        > .col-lg-3:nth-child(1) { order: 2; visibility: hidden; } // separator 1
+        > .col-lg-3:nth-child(2) { order: 3; visibility: hidden; } // separator 2
+        > .col-lg-3:nth-child(3) { order: 1; visibility: visible; } // main visible block
+        > .col-lg-3:nth-child(4) { order: 4; visibility: visible; } // main visible block
+      }
+
+      // === Medium screens (MD): only two columns visible, each taking 50% width (col-md-6) ===
+      @media (min-width: 768px) and (max-width: 991.98px) {
+        > .col-lg-3:nth-child(1),
+        > .col-lg-3:nth-child(2) {
+          display: none;            // hide separators
+        }
+        > .col-lg-3:nth-child(3),
+        > .col-lg-3:nth-child(4) {
+          display: block;           // show main columns
+          visibility: visible;
+        }
+        // order: 3 first, then 4
+        > .col-lg-3:nth-child(3) { order: 1; }
+        > .col-lg-3:nth-child(4) { order: 2; }
+      }
+
+      // === Small screens (< MD): stacked vertically, 3 above 4, full width ===
+      @media (max-width: 767.98px) {
+        > .col-lg-3:nth-child(1),
+        > .col-lg-3:nth-child(2) {
+          display: none;            // hide separators
+        }
+        > .col-lg-3:nth-child(3),
+        > .col-lg-3:nth-child(4) {
+          display: block;
+          visibility: visible;
+        }
+        // order: 3 first, then 4
+        > .col-lg-3:nth-child(3) { order: 1; }
+        > .col-lg-3:nth-child(4) { order: 2; }
+      }
+    }
+  }
+  #block21 {
+    h4, h5 {
+      color: white;
+    }
+    a.hybtn {
+      background-color: white;
+      color: #292C2F;
+      border-color: #292C2F;
+    }
+  }
+}
+
+// then our 3 modules.
+@import "banner";
+@import "carousel";
+@import "market";
+@import "frontpage_partners";

@@ -1,0 +1,41 @@
+{{!
+    This file is part of Moodle - http://moodle.org/
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
+}}
+{{#block21enabled}}
+    <section id="block21" style="background-color: #3276BA;" class="mb-6 mt-6 hy-pt-40" role="region" aria-label="{{{title}}}">
+        <div class="container">
+            <div class="section-title-fp hytext text-center hy-pb-40">
+                <h4 class="hy-mb-25">{{{title}}}</h4>
+                <h5>{{subtext}}</h5>
+            </div>
+
+            <div class="row justify-content-center hy-pb-40">
+                {{#images}}
+                    <div class="col-6 col-md-3 mb-3 d-flex">
+                        <img src="{{url}}" alt="" class="img-fluid rounded shadow-sm {{alignclass}}" aria-hidden="true" />
+                    </div>
+                {{/images}}
+            </div>
+
+            <div class="text-center hy-pb-40">
+                <a href="{{buttonurl}}" class="hybtn" aria-label="{{buttontext}}">
+                    {{buttontext}}
+                </a>
+            </div>
+        </div>
+    </section>
+{{/block21enabled}}
+

@@ -1,0 +1,99 @@
+{{!
+    This file is part of Moodle - http://moodle.org/
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
+}}
+<div class="block04design1 black-bg blockbgcolor" role="region" aria-label="{{#str}}block04section, theme_edeffinum{{/str}}">
+    <div class="container-fluid blockbgcolor-b" style="margin-top: 1rem;">
+        <div class="row">
+            <div class="col-sm-12 hy-pb-20">
+                <div class="section-title-fp text-center hytext">
+                    <h4>{{block04header}}</h4>
+                </div>
+            </div>
+        </div>
+        <div class="row text-center d-none d-sm-none d-md-block">
+            <div id="block04design1Carousel" class="carousel slide w-100" data-ride="carousel" aria-label="{{#str}}block04carousel, theme_edeffinum{{/str}}">
+                <div class="carousel-inner w-100 " role="listbox">
+                    <div class="carousel-item row no-gutters active" role="group" aria-label="{{#str}}block04group1, theme_edeffinum{{/str}}">
+                        {{#block04_1}}
+                            <div class="col-md-3 float-left">
+                                <div class="single-project" style="background-image: url({{{image}}});">
+                                    <div class="project-inner">
+                                        <h5><a class="text-decoration-none" href="{{link}}" aria-label="{{title}}">{{title}}</a></h5>
+                                        <p><a class="text-decoration-none" href="{{link}}">{{caption}}</a></p>
+                                    </div>
+                                </div>
+                            </div>
+                        {{/block04_1}}
+                    </div>
+                    <div class="carousel-item row no-gutters" role="group" aria-label="{{#str}}block04group2, theme_edeffinum{{/str}}">
+                        {{#block04_2}}
+                            <div class="col-md-3 float-left">
+                                <div class="single-project" style="background-image: url({{{image}}});">
+                                    <div class="project-inner">
+                                        <h5><a class="text-decoration-none" href="{{link}}" aria-label="{{title}}">{{title}}</a></h5>
+                                        <p><a class="text-decoration-none" href="{{link}}">{{caption}}</a></p>
+                                    </div>
+                                </div>
+                            </div>
+                        {{/block04_2}}
+                    </div>
+                </div>
+                <div class="d-none d-sm-block d-md-none d-block d-sm-none">
+                    <a class="carousel-control-prev " href="#block04design1Carousel" data-slide="prev" aria-label="{{#str}}previousslide, theme_edeffinum{{/str}}">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </a>
+                    <a class="carousel-control-next" href="#block04design1Carousel"  data-slide="next" aria-label="{{#str}}nextslide, theme_edeffinum{{/str}}">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </a>
+                </div>
+            </div>
+            <div class="d-none d-sm-none d-md-block ml-auto pb-3 mt-5 pl-5 pr-5">
+                <div>
+                    <a class="btn-sm float-sm-left block04design1__arrow text-decoration-none" href="#block04design1Carousel" role="button" data-slide="prev" aria-label="{{#str}}previousslide, theme_edeffinum{{/str}}"><i class="fa fa-chevron-left"></i></a>
+                    <a class="hire-us-btn hybtn" href="{{block04buttonlink}}">{{block04button}}</a>
+                    <a class="btn-sm float-sm-right block04design1__arrow text-decoration-none" href="#block04design1Carousel" role="button" data-slide="next" aria-label="{{#str}}nextslide, theme_edeffinum{{/str}}"><i class="fa fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="container text-center my-3 d-md-none d-lg-none d-xl-none">
+            <div class="blockbgcolor-b">
+                <a class="hire-us-btn hybtn" href="{{block04buttonlink}}">{{block04button}}</a>
+            </div>
+            <div id="block04design1CarouselMobile" class="carousel slide w-100" data-ride="carousel" aria-label="{{#str}}block04carouselmobile, theme_edeffinum{{/str}}">
+                <div class="carousel-inner w-100" >
+                    {{#block04}}
+                        <div class="carousel-item col-md-3 float-left {{#active}}active{{/active}} " role="group" aria-label="{{title}}">
+                            <div class="single-project" style="background-image: url({{{image}}});">
+                                <div class="project-inner">
+                                    <h5><a class="text-decoration-none" href="{{link}}" aria-label="{{title}}">{{title}}</a></h5>
+                                    <p><a class="text-decoration-none" href="{{link}}">{{caption}}</a></p>
+                                </div>
+                            </div>
+                        </div>
+                    {{/block04}}
+                </div>
+                <a class="carousel-control-prev " href="#block04design1CarouselMobile" data-slide="prev" aria-label="{{#str}}previousslide, theme_edeffinum{{/str}}">
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                </a>
+                <a class="carousel-control-next" href="#block04design1CarouselMobile"  data-slide="next" aria-label="{{#str}}nextslide, theme_edeffinum{{/str}}">
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+

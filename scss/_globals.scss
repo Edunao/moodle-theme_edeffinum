@@ -1,0 +1,177 @@
+// Any top-level overrides that don't belong in a specific page.
+
+#page.drawers {
+  margin-top: 0 !important;
+  padding: 0 !important;
+}
+////////////////////////////////////
+///// NAVBAR //////////////////////
+///////////////////////////////////
+.drawerheader img.logo {
+  display: none;
+}
+#logo-above-navbar {
+  background-color: #fff;
+  a img {
+    max-height: 95px;
+  }
+  max-height: 95px;
+}
+#logo-above-navbar + nav.navbar {
+  border-top-color: $primary;
+  .primary-navigation {
+    margin-left: auto;
+  }
+}
+#navbarhy .primary-navigation, #page-site-index #navbarhy .navbar-nav {
+  color: #3276BA !important;
+  a.nav-link {
+    color: #3276BA !important;
+    &:hover {
+      color: #292C2F !important;
+    }
+  }
+  a.nav-link.active {
+    color: #292C2F !important;
+    &:hover {
+      color: #3276BA !important;
+    }
+  }
+  a.dropdown-item:hover {
+    background-color: #3276BA !important;
+  }
+
+  li[data-key="mycourses"], li[data-key="calendar"] {
+    display: none;
+  }
+}
+
+a.hybtn {
+  border-radius: 0.5rem;
+}
+// Enrol-index heading spacing.
+#page-enrol-index h1.h2 {
+  margin-bottom: 3rem;
+}
+
+@media (min-width: 992px) {
+  .drawer-left, .drawer-right {
+    top: 0;
+    height: calc(100vh - 0px);
+  }
+}
+
+/* ----------------------------------------------------------
+   RESET DES STYLES DE FOCUS INCOHÉRENTS DU THÈME PARENT
+   On neutralise tous les overrides du parent qui annulent
+   le focus ou le rendent invisible.
+   ---------------------------------------------------------- */
+a:focus,
+button:focus,
+[role="button"]:focus,
+.nav-link:focus,
+.moremenu .nav-link:focus,
+.sr-only-focusable:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none !important;
+  box-shadow: none !important;
+}
+
+
+/* ----------------------------------------------------------
+   FOCUS VISUEL ACCESSIBLE (WCAG 2.4.7 / RGAA)
+   On applique un contour clair, épais et visible.
+   Pas de fond, pas de surcouche, pas de hack : simple et propre.
+   ---------------------------------------------------------- */
+:focus-visible,
+a:focus-visible,
+button:focus-visible,
+[role="button"]:focus-visible,
+.nav-link:focus-visible,
+.moremenu .nav-link:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid $focus-color !important;
+  outline-offset: 3px !important;
+  box-shadow: none !important;
+}
+
+
+/* ----------------------------------------------------------
+   FOCUS NON-VISIBLE (compatibilité)
+   Si un élément reçoit :focus mais n'est pas considéré
+   comme focus-visible, alors on évite d'afficher un style fantôme.
+   ---------------------------------------------------------- */
+:focus:not(:focus-visible) {
+  outline: none !important;
+}
+
+
+/* ----------------------------------------------------------
+   NAVBAR COULEURS (corrige les règles du thème parent)
+   Le thème parent applique des couleurs de hover/focus qui
+   masquent le contour. On remet un comportement propre.
+   ---------------------------------------------------------- */
+.navbar-light .nav-link:focus,
+.navbar-light .langbutton:focus,
+.moremenu .nav-link:focus {
+  color: inherit !important;
+  background-color: transparent !important;
+}
+
+
+/* ----------------------------------------------------------
+   NAVBAR FIXÉE EN HAUT
+   Le style du focus doit rester visible dans ce contexte.
+   ---------------------------------------------------------- */
+.navbar.fixed-top .nav-link:focus-visible {
+  outline: 3px solid $focus-color !important;
+  outline-offset: 3px !important;
+}
+
+
+/* ----------------------------------------------------------
+   MOREMENU MOODLE
+   Le thème parent force un fond gris au focus.
+   On corrige sans altérer le design.
+   ---------------------------------------------------------- */
+.moremenu .nav-link:focus-visible {
+  background-color: transparent !important;
+  border-bottom: 3px solid $focus-color !important;
+}
+
+
+/* ----------------------------------------------------------
+   HOVER / FOCUS NON-VISIBLE
+   On empêche le hover/focus du parent d'effacer notre contour.
+   ---------------------------------------------------------- */
+.nav-link:hover,
+.nav-link:focus:not(:focus-visible),
+.moremenu .nav-link:hover {
+  text-decoration: none;
+  background-color: transparent !important;
+  border-color: transparent !important;
+}
+
+
+/* ----------------------------------------------------------
+   DROPDOWN ACCESSIBLE
+   ---------------------------------------------------------- */
+a.dropdown-toggle:focus-visible {
+  outline: 3px solid $focus-color !important;
+  outline-offset: 3px !important;
+}
+
+
+/* ----------------------------------------------------------
+   BOUTONS (btn, Atto, formulaires)
+   ---------------------------------------------------------- */
+button:focus-visible,
+.btn:focus-visible,
+.btn-link:focus-visible {
+  outline: 3px solid $focus-color !important;
+  outline-offset: 3px !important;
+}

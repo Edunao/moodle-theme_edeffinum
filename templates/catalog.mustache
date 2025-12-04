@@ -1,0 +1,26 @@
+<div class="courses-catalog">
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-2 courses-filter" role="region" aria-label="{{#str}}filterstitle, theme_edeffinum{{/str}}">
+                <h4>{{#str}}filterstitle, theme_edeffinum{{/str}}</h4>
+                {{{filtersform}}}
+            </div>
+
+            <div class="col-md-10">
+                <div id="catalog-search-container" class="d-flex align-items-center gap-2 flex-wrap" role="search" aria-label="{{#str}}searchcourses, theme_edeffinum{{/str}}">
+                    <label for="catalog-search" class="sr-only">{{#str}}searchcourses, theme_edeffinum{{/str}}</label>
+                    <input id="catalog-search" type="search" class="form-control" value="{{search}}"
+                           placeholder="{{#str}}searchcourses, theme_edeffinum{{/str}}" aria-label="{{#str}}searchcourses, theme_edeffinum{{/str}}">
+                    <span id="catalog-result-count" aria-live="polite">0 {{#str}}resultsfound, theme_edeffinum{{/str}}</span>
+                    <span id="catalog-page-info" aria-live="polite">{{#str}}pageinfo, theme_edeffinum, {"current":1,"total":1}{{/str}}</span>
+                </div>
+
+                <div id="courses-tiles" class="row mt-3" role="list"></div>
+
+                <nav id="catalog-pager-wrap" class="d-flex justify-content-center mt-3" aria-label="{{#str}}pagination, theme_edeffinum{{/str}}">
+                    <ul id="catalog-pagination" class="pagination" role="list"></ul>
+                </nav>
+            </div>
+        </div>
+    </div>
+</div>

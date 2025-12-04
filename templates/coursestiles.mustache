@@ -1,0 +1,33 @@
+{{#courses}}
+    <div class="col-12 col-sm-6 col-md-4 course-tile-container" role="listitem">
+        <a href="{{{courseurl}}}" class="course-tile" data-courseid="{{{courseid}}}" aria-label="{{#str}}opencourse, theme_edeffinum{{/str}}: {{{title}}}">
+            <div class="course-tile-upper-section" style="background-image: url({{{imagelink}}}) !important;"></div>
+            <div class="course-tile-lower-section">
+                <div class="lower-section-header">
+                    <div class="course-tile-title">
+                        {{{title}}}
+                    </div>
+                </div>
+                <div class="footer-section-header">
+                    {{#techno}}
+                        <div class="course-tile-techno">{{#str}}
+                            course_tile_technology, theme_edeffinum{{/str}} {{{.}}}</div>
+                    {{/techno}}
+                    {{#domain}}
+                        <div class="course-tile-domain">{{#str}}
+                            course_tile_domain, theme_edeffinum{{/str}} {{{.}}}</div>
+                    {{/domain}}
+                    {{#thematic}}
+                        <div class="course-tile-thematic">{{#str}}
+                            course_tile_thematic, theme_edeffinum{{/str}} {{{.}}}</div>
+                    {{/thematic}}
+                    {{#degree}}
+                        <div class="course-tile-degree">
+                            {{#str}}course_tile_degree, theme_edeffinum{{/str}} {{{.}}}
+                        </div>
+                    {{/degree}}
+                </div>
+            </div>
+        </a>
+    </div>
+{{/courses}}

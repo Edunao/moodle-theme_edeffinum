@@ -1,0 +1,24 @@
+#page-login-index {
+  .login-wrapper {
+    align-items: start;
+
+    .login-languagemenu {
+      display: none;
+      & + .divider {
+        display: none;
+      }
+    }
+  }
+
+  // Input group elements display border radius depending on the proximity of other elements.
+  // This corrects border radius of the input when 'small screen only' mode hides the toggle button.
+  .toggle-sensitive-wrapper.small-screens-only.input-group:not(.has-validation) > {
+    input[type="password"] {
+      border-bottom-right-radius: 0;
+      border-top-right-radius: 0;
+    }
+    .input-group-append .toggle-sensitive-btn {
+      display: inline-block;
+    }
+  }
+}

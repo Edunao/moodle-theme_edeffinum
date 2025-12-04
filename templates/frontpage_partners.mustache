@@ -1,0 +1,22 @@
+<div class="frontpage-partners hy-pt-40 hy-pb-40" role="region" aria-label="{{#str}}partnerssection, theme_edeffinum{{/str}}">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12">
+                <div class="section-title-fp hytext text-center hy-pb-40">
+                    <h4>{{#str}}partnerstitle, theme_edeffinum{{/str}}</h4>
+                </div>
+            </div>
+        </div>
+    </div>
+    {{#lines}}
+        <div class="partners-line" role="list">
+            {{#logos}}
+                <div class="partner-logo" style="width: {{width}}%;" role="listitem">
+                    <a href="{{link}}" target="_blank" rel="noopener" aria-label="{{alt}}">
+                        <img src="{{image}}" alt="{{alt}}">
+                    </a>
+                </div>
+            {{/logos}}
+        </div>
+    {{/lines}}
+</div>

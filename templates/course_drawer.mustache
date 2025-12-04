@@ -1,0 +1,42 @@
+<div class="drawer-course-content">
+
+    <div class="drawer-course-header" role="region" aria-label="{{#str}}coursedetails, theme_edeffinum{{/str}}">
+
+        <h1 class="drawer-course-title">{{fullname}}</h1>
+        {{#degree}}<h2 class="drawer-course-subtitle">{{degree}}</h2>{{/degree}}
+
+        <div class="course-meta-line" role="list">
+            {{#length}}<span role="listitem"><strong>{{#str}}length, theme_edeffinum{{/str}}</strong> {{.}}</span>{{/length}}
+            {{#languages}}<span role="listitem"><strong>{{#str}}languages, theme_edeffinum{{/str}}</strong> {{.}}</span>{{/languages}}
+            {{#targetaudience}}<span role="listitem"><strong>{{#str}}targetaudience, theme_edeffinum{{/str}}</strong> {{.}}</span>{{/targetaudience}}
+        </div>
+    </div>
+
+    <div class="drawer-course-body" role="region" aria-label="{{#str}}coursecontent, theme_edeffinum{{/str}}">
+        {{#skills}}
+            <div class="skills-section" role="region" aria-label="{{#str}}skills, theme_edeffinum{{/str}}">
+                {{{.}}}
+            </div>
+        {{/skills}}
+
+        {{#video}}
+            <div class="video-preview" role="region" aria-label="{{#str}}videopreview, theme_edeffinum{{/str}}">
+                <iframe src="{{video}}" frameborder="0" allowfullscreen title="{{#str}}coursevideo, theme_edeffinum{{/str}}"></iframe>
+            </div>
+            <div class="wave-container" aria-hidden="true"></div>
+        {{/video}}
+
+        {{#description}}
+            <div class="course-description" role="region" aria-label="{{#str}}description, theme_edeffinum{{/str}}">
+                {{{.}}}
+            </div>
+        {{/description}}
+
+        {{#downloadlink}}
+            <a class="btn btn-secondary mt-3" href="{{downloadlink}}" download aria-label="{{#str}}downloadfile, theme_edeffinum{{/str}}">
+                {{#str}}download, moodle{{/str}}
+            </a>
+        {{/downloadlink}}
+    </div>
+
+</div>

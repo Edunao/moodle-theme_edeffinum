@@ -1,0 +1,104 @@
+#page-theme-edeffinum-pages-catalog {
+
+  #courses-tiles.is-loading {
+    position: relative;
+    opacity: .6;
+  }
+  #courses-tiles.is-loading::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    margin: auto;
+    width: 2.25rem;
+    height: 2.25rem;
+    border-radius: 50%;
+    border: 3px solid rgba(0,0,0,.15);
+    border-top-color: rgba(0,0,0,.5);
+    animation: edeffinum-spin 0.8s linear infinite;
+  }
+  @keyframes edeffinum-spin {
+    to { transform: rotate(360deg); }
+  }
+
+  .course-tile-container {
+    margin-bottom: 1.5rem;
+  }
+
+  .course-tile {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    text-decoration: none;
+    color: inherit;
+    background-color: #fff;
+    transition: box-shadow 0.3s ease, transform 0.3s ease;
+
+    &:hover {
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+      transform: translateY(-2px);
+      text-decoration: none;
+    }
+  }
+
+
+  .course-tile-upper-section {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    width: 100% !important;
+    height: 200px;
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+    background-size: cover;
+    background-position: center center;
+    overflow: hidden;
+  }
+
+  .course-tile-techno-badge {
+    position: absolute;
+    top: 10px;
+    left: 10px;
+    background-color: rgba(255, 255, 255, 0.85);
+    color: #083e6c;
+    padding: 0.3rem 0.6rem;
+    border-radius: 5px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  }
+
+  .course-tile-lower-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1rem;
+    flex-grow: 1;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+  }
+
+  .course-tile-title {
+    font-size: 1.1rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+  }
+
+  .footer-section-header {
+    font-size: 1rem;
+    height: 100%;
+  }
+
+  .course-tile-techno,
+  .course-tile-domain,
+  .course-tile-thematic,
+  .course-tile-diploma,
+  .course-tile-skills {
+    margin-bottom: 0.5rem;
+  }
+
+}

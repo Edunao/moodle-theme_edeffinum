@@ -1,0 +1,42 @@
+<div class="course-tile-content" role="region" aria-label="{{#str}}coursetilecontent, theme_edeffinum{{/str}}">
+    <button class="close-tile" aria-label="{{#str}}closecoursetile, theme_edeffinum{{/str}}">× {{#str}}close, theme_edeffinum{{/str}}</button>
+    <h2>{{fullname}}</h2>
+
+    <div class="course-description" role="region" aria-label="{{#str}}description, theme_edeffinum{{/str}}">
+        {{{intro}}}
+    </div>
+
+    {{#techno}}
+        <p><strong>{{#str}}course_tile_technology, theme_edeffinum{{/str}}</strong> {{.}}</p>
+    {{/techno}}
+
+    {{#domain}}
+        <p><strong>{{#str}}course_tile_domain, theme_edeffinum{{/str}}</strong> {{.}}</p>
+    {{/domain}}
+
+    {{#thematic}}
+        <p><strong>{{#str}}course_tile_thematic, theme_edeffinum{{/str}}</strong> {{.}}</p>
+    {{/thematic}}
+
+    {{#degree}}
+        <p><strong>{{#str}}course_tile_degree, theme_edeffinum{{/str}}</strong> {{.}}</p>
+    {{/degree}}
+
+    {{#length}}
+        <p><strong>{{#str}}length, theme_edeffinum{{/str}}</strong> {{.}}</p>
+    {{/length}}
+
+    {{#targetaudience}}
+        <p><strong>{{#str}}targetaudience, theme_edeffinum{{/str}}</strong> {{.}}</p>
+    {{/targetaudience}}
+
+    {{#customdata}}
+        <div class="custom-fields" role="region" aria-label="{{#str}}additionalfields, theme_edeffinum{{/str}}">
+            {{#fielddata}}
+                <p><strong>{{name}} :</strong> {{{fielddata}}}</p>
+            {{/fielddata}}
+        </div>
+    {{/customdata}}
+
+    <p><a href="{{courseurl}}" class="btn btn-primary" aria-label="{{#str}}accesstocourse, theme_edeffinum{{/str}}">{{#str}}course_tile_access, theme_edeffinum{{/str}}</a></p>
+</div>

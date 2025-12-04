@@ -1,0 +1,53 @@
+<div class="block03design1 gray-bg" role="region" aria-label="{{#str}}domainsandtechnologies, theme_edeffinum{{/str}}">
+    <div class="container">
+        <div class="row blockbgcolor-t">
+            <div class="col-12 text-center blockbgcolor-b">
+                <div class="section-title-fp hytext">
+                    <h4>{{domain_header}}</h4>
+                </div>
+            </div>
+        </div>
+        <div class="row" role="list">
+            {{#domain_items}}
+                <div class="col-lg-4 col-md-6" role="listitem">
+                    <div class="single-bemax-item d-flex">
+                        <div class="item-icon">
+                            <a class="text-decoration-none" href="{{link}}" aria-label="{{title}}">
+                                {{{iconhtml}}}
+                            </a>
+                        </div>
+                        <div class="item-content">
+                            <h6><a class="text-decoration-none" href="{{link}}" aria-label="{{title}}">{{title}}</a></h6>
+                            <div>{{{caption}}}</div>
+                        </div>
+                    </div>
+                </div>
+            {{/domain_items}}
+        </div>
+
+        <div class="row blockbgcolor-t mt-5">
+            <div class="col-12 text-center blockbgcolor-b">
+                <div class="section-title-fp hytext">
+                    <h4>{{tech_header}}</h4>
+                </div>
+            </div>
+        </div>
+        <div class="row" role="list">
+            {{#tech_items}}
+                <div class="col-lg-4 col-md-6" role="listitem">
+                    <div class="single-bemax-item d-flex">
+                        <div class="item-icon">
+                            <a class="text-decoration-none" href="{{link}}" aria-label="{{title}}">
+                                {{{iconhtml}}}
+                            </a>
+                        </div>
+                        <div class="item-content">
+                            <h6><a class="text-decoration-none" href="{{link}}" aria-label="{{title}}">{{title}}</a></h6>
+                            <div>{{{caption}}}</div>
+                        </div>
+                    </div>
+                </div>
+            {{/tech_items}}
+        </div>
+    </div>
+</div>

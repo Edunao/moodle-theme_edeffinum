@@ -1,0 +1,104 @@
+/* Courses Filter */
+#page-theme-edeffinum-pages-catalog {
+  .collapsible-actions {
+    display: none;
+  }
+
+  .courses-filter {
+    color: #083e6c;
+    padding-left: 5px;
+    padding-rigth: 5px;
+  }
+
+  .courses-filter .fitem > div:first-of-type {
+    display: none;
+  }
+
+  .courses-filter fieldset {
+    margin-left: 0px;
+    border-bottom: none;
+  }
+
+  .courses-filter fieldset.collapsible legend a.fheader {
+    margin: 0 10px;
+    padding: 0;
+    background: none;
+    display: block;
+    border-bottom: 1px solid #fff;
+    color: #fff;
+    text-decoration: none;
+  }
+
+  .courses-filter legend i.fa {
+    color: #fff;
+    float: right;
+    margin-top: -2rem;
+    margin-right: 1rem;
+  }
+
+  .courses-filter .form-group.row {
+    margin-bottom: 0;
+  }
+
+  .button-typeahead.public {
+    padding: 1px 2px;
+    -webkit-border-radius: 1px;
+    -moz-border-radius: 1px;
+    border-radius: 1px;
+    margin-right: 5px;
+    font-size: 12px;
+  }
+
+  .button-typeahead.public i {
+    padding-left: 5px;
+  }
+
+  /* Search */
+  .courses-catalog .search.course input#search-input {
+    width: 100%;
+    padding-left: 50px;
+  }
+
+  .search.course input {
+    background-color: #dbe0e4;
+    color: #71859d;
+  }
+
+  .search input {
+    background-color: #cdeaf8;
+    border: 0;
+    padding: 10px 5px;
+    margin: 0;
+    -webkit-transition: unset;
+    -o-transition: unset;
+    transition: unset;
+    width: 90%;
+    display: inline;
+    font-size: 18px;
+    color: #0095db;
+    opacity: 1;
+  }
+
+  .courses-catalog .search.course .fa.icon {
+    position: absolute;
+    left: 30px;
+    top: 10px;
+    font-size: 26px;
+  }
+}
+
+
+#page-course-index-category .button-typeahead.public {
+  padding: 3px 4px;
+  border-radius: 4px;
+  margin-right: 5px;
+  font-size: 12px;
+  background-color: #083e6c;
+  color: #fff;
+  border: 0;
+}
+
+#page-course-index-category .icons-collapse-expand,
+#page-course-index-category .icons-collapse-expand:hover {
+  color: #083e6c;
+}
